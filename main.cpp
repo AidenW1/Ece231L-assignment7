@@ -20,9 +20,10 @@ int main()
 
 	Electric_Field E_components(1e5, 10.9, 1.7e2);
 
-	std::cout << "Electric Field default magnitude: " << E_default.calculateMagnitude() << std::endl;
-	std::cout << "Electric Field components magnitude: " << E_components.calculateMagnitude() << std::endl;
-	std::cout << "Electric Field components inner product: " << E_components.calculateInnerProduct() << std::endl;
+	std::cout << "Electric Field Default Magnitude: " << E_default.calculateMagnitude() << std::endl;
+	std::cout << "Electric Field Components Magnitude: " << E_components.calculateMagnitude() << std::endl;
+	std::cout << "Electric Field Default Inner Product: " << E_default.calculateInnerProduct() << std::endl;
+	std::cout << "Electric Field Components Inner Product: " << E_components.calculateInnerProduct() << std::endl;
 
 
 	Magnetic_Field B_default;
@@ -32,9 +33,13 @@ int main()
 
 	Magnetic_Field B_components(1e5, 10.9, 1.7e2);
 
-	std::cout << "Magnetic Field default magnitude: " << B_default.calculateMagnitude() << std::endl;
-	std::cout << "Magnetic Field components magnitude: " << B_components.calculateMagnitude() << std::endl;
-
+	std::cout << "Magnetic Field Default Magnitude: " << B_default.calculateMagnitude() << std::endl;
+	std::cout << "Magnetic Field Components Magnitude: " << B_components.calculateMagnitude() << std::endl;
+	
+	std::cout << "Magnetic Field Default ";
+	B_default.calculateUnitVector();
+	
+	std::cout << "Magnetic Field Components ";
 	B_components.calculateUnitVector();
 
 

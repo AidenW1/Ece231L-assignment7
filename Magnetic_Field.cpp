@@ -50,5 +50,5 @@ void Magnetic_Field::calculateUnitVector()
 {
 	double mag = calculateMagnitude();
 	if (mag == 0){std::cout << "vector is undefined" << std::endl; return;}
-	std::cout << "Magnetic Field Unit V:ector: (" << B[0] / mag << ", " << B[1] / mag << ", " << B[2] / mag << ")" << std::endl;	
+	std::cout << "Unit Vector: (" << B[0] / mag << ", " << B[1] / mag << ", " << B[2] / mag << ")" << std::endl;	
 }
